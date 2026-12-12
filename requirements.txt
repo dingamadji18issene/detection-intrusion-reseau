@@ -1,0 +1,7 @@
+@"
+flask
+pandas
+numpy
+scikit-learn
+joblib
+"@ | Out-File -Encoding utf8 requirements.txt
